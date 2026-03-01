@@ -6,10 +6,10 @@
   const mainMessage = document.getElementById("mainMessage");
 
   const lines = [
-    "No se exactamente que paso, pero me importa como te sientes.",
-    "Perdon si te hice dano, nunca fue mi intencion.",
-    "Quiero escucharte y entenderte mejor.",
-    "Te amo, y quiero arreglar esto contigo."
+    "no",
+    "ta",
+    "terminado",
+    "Te amo"
   ];
 
   let i = 0;
