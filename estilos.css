@@ -1,0 +1,113 @@
+:root {
+  --bg1: #2d1025;
+  --bg2: #120816;
+  --card: rgba(255, 242, 249, 0.12);
+  --line: rgba(255, 206, 229, 0.35);
+  --text: #fff4fb;
+  --muted: #ffd6e9;
+  --accent: #ff7db8;
+  --accent-2: #ffb3d4;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: "Outfit", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 20% 20%, #5c2146 0, transparent 35%),
+    radial-gradient(circle at 80% 75%, #4a1639 0, transparent 32%),
+    linear-gradient(180deg, var(--bg1), var(--bg2));
+}
+
+#hearts {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.card {
+  position: relative;
+  z-index: 2;
+  width: min(760px, 92vw);
+  margin: 7vh auto;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 30px;
+  backdrop-filter: blur(8px);
+  background: var(--card);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+.tag {
+  margin: 0;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-size: 0.73rem;
+  color: var(--muted);
+}
+
+h1 {
+  margin: 6px 0 12px;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(2.3rem, 7vw, 4rem);
+  font-weight: 400;
+}
+
+.message {
+  margin: 0;
+  font-size: clamp(1.03rem, 2.6vw, 1.2rem);
+  line-height: 1.65;
+}
+
+.buttons {
+  margin-top: 22px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary {
+  background: linear-gradient(180deg, var(--accent-2), var(--accent));
+  color: #541531;
+}
+
+.ghost {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.reasons {
+  margin: 18px 0 0;
+  padding-left: 20px;
+  line-height: 1.7;
+  color: #ffe6f2;
+}
+
+.final {
+  margin-top: 20px;
+  padding: 14px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  background: rgba(255, 180, 220, 0.08);
+}
+
+.hidden { display: none; }
+
+@media (max-width: 700px) {
+  .card { margin: 4vh auto; padding: 22px; }
+}
